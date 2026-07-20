@@ -1,0 +1,6 @@
+{
+  "name": "شجرة العائلة",
+  "description": "منصة SaaS متكاملة باللغة العربية لتصميم وإدارة شجرة العائلة بطريقة آلية فاخرة وتصديرها بصيغة PDF عالية الدقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
